@@ -2,19 +2,28 @@
  {
   "date": "2026-12-01",
   "cambros_washed": 1256,
-  "source": "Site WhatsApp count (provisional)",
-  "provisional": true,
+  "source": "Daily facility report",
+  "provisional": false,
   "dc_photos": 30,
   "checkin_photos": 5,
   "photos_loaded": true
  },
  {
   "date": "2026-12-02",
+  "cambros_washed": 1030,
+  "source": "Daily facility report",
+  "provisional": false,
+  "dc_photos": 20,
+  "checkin_photos": 4,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-03",
   "cambros_washed": null,
   "source": "Day in progress",
   "provisional": true,
-  "dc_photos": 11,
-  "checkin_photos": 4,
+  "dc_photos": 16,
+  "checkin_photos": 2,
   "photos_loaded": true
  }
 ]
