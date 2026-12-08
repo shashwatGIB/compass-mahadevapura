@@ -1,9 +1,74 @@
 [
- {"date": "2026-12-01", "cambros_washed": 1256, "source": "Daily facility report", "provisional": false, "dc_photos": 30, "checkin_photos": 5, "photos_loaded": true},
- {"date": "2026-12-02", "cambros_washed": 1030, "source": "Daily facility report", "provisional": false, "dc_photos": 20, "checkin_photos": 4, "photos_loaded": true},
- {"date": "2026-12-03", "cambros_washed": 1089, "source": "Daily facility report", "provisional": false, "dc_photos": 23, "checkin_photos": 2, "photos_loaded": true},
- {"date": "2026-12-04", "cambros_washed": 1158, "source": "Daily facility report", "provisional": false, "dc_photos": 22, "checkin_photos": 0, "photos_loaded": true},
- {"date": "2026-12-05", "cambros_washed": 596, "source": "Site WhatsApp count (provisional)", "provisional": true, "dc_photos": 16, "checkin_photos": 1, "photos_loaded": true},
- {"date": "2026-12-06", "cambros_washed": null, "source": "Day in progress", "provisional": true, "dc_photos": 13, "checkin_photos": 0, "photos_loaded": true},
- {"date": "2026-12-07", "cambros_washed": null, "source": "Day in progress", "provisional": true, "dc_photos": 14, "checkin_photos": 0, "photos_loaded": true}
+ {
+  "date": "2026-12-01",
+  "cambros_washed": 1256,
+  "source": "Daily facility report",
+  "provisional": false,
+  "dc_photos": 30,
+  "checkin_photos": 5,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-02",
+  "cambros_washed": 1030,
+  "source": "Daily facility report",
+  "provisional": false,
+  "dc_photos": 20,
+  "checkin_photos": 4,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-03",
+  "cambros_washed": 1089,
+  "source": "Daily facility report",
+  "provisional": false,
+  "dc_photos": 23,
+  "checkin_photos": 2,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-04",
+  "cambros_washed": 1158,
+  "source": "Daily facility report",
+  "provisional": false,
+  "dc_photos": 22,
+  "checkin_photos": 0,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-05",
+  "cambros_washed": 596,
+  "source": "Site WhatsApp count (provisional)",
+  "provisional": true,
+  "dc_photos": 16,
+  "checkin_photos": 1,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-06",
+  "cambros_washed": null,
+  "source": "Day in progress",
+  "provisional": true,
+  "dc_photos": 13,
+  "checkin_photos": 0,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-07",
+  "cambros_washed": 1132,
+  "source": "Site WhatsApp count (provisional)",
+  "provisional": true,
+  "dc_photos": 26,
+  "checkin_photos": 0,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-08",
+  "cambros_washed": null,
+  "source": "Day in progress",
+  "provisional": true,
+  "dc_photos": 15,
+  "checkin_photos": 0,
+  "photos_loaded": true
+ }
 ]
