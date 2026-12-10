@@ -73,11 +73,20 @@
  },
  {
   "date": "2026-12-09",
+  "cambros_washed": 906,
+  "source": "Daily facility report",
+  "provisional": false,
+  "dc_photos": 25,
+  "checkin_photos": 1,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-10",
   "cambros_washed": null,
   "source": "Day in progress",
   "provisional": true,
-  "dc_photos": 14,
-  "checkin_photos": 1,
+  "dc_photos": 18,
+  "checkin_photos": 2,
   "photos_loaded": true
  }
 ]
