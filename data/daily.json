@@ -1,1 +1,137 @@
-[{"date":"2026-12-01","cambros_washed":1256,"source":"Daily facility report","provisional":false,"dc_photos":30,"checkin_photos":5,"photos_loaded":true},{"date":"2026-12-02","cambros_washed":1030,"source":"Daily facility report","provisional":false,"dc_photos":20,"checkin_photos":4,"photos_loaded":true},{"date":"2026-12-03","cambros_washed":1089,"source":"Daily facility report","provisional":false,"dc_photos":23,"checkin_photos":2,"photos_loaded":true},{"date":"2026-12-04","cambros_washed":1158,"source":"Daily facility report","provisional":false,"dc_photos":22,"checkin_photos":0,"photos_loaded":true},{"date":"2026-12-05","cambros_washed":596,"source":"Daily facility report","provisional":false,"dc_photos":16,"checkin_photos":1,"photos_loaded":true},{"date":"2026-12-06","cambros_washed":462,"source":"Daily facility report","provisional":false,"dc_photos":13,"checkin_photos":0,"photos_loaded":true},{"date":"2026-12-07","cambros_washed":1132,"source":"Daily facility report","provisional":false,"dc_photos":26,"checkin_photos":0,"photos_loaded":true},{"date":"2026-12-08","cambros_washed":1227,"source":"Daily facility report","provisional":false,"dc_photos":27,"checkin_photos":0,"photos_loaded":true},{"date":"2026-12-09","cambros_washed":906,"source":"Daily facility report","provisional":false,"dc_photos":25,"checkin_photos":1,"photos_loaded":true},{"date":"2026-12-10","cambros_washed":1256,"source":"Daily facility report","provisional":false,"dc_photos":27,"checkin_photos":2,"photos_loaded":true},{"date":"2026-12-11","cambros_washed":1181,"source":"Daily facility report","provisional":false,"dc_photos":23,"checkin_photos":2,"photos_loaded":true},{"date":"2026-12-12","cambros_washed":304,"source":"Daily facility report","provisional":false,"dc_photos":9,"checkin_photos":0,"photos_loaded":true},{"date":"2026-12-13","cambros_washed":597,"source":"Daily facility report","provisional":false,"dc_photos":4,"checkin_photos":0,"photos_loaded":true},{"date":"2026-12-14","cambros_washed":null,"source":"Day in progress","provisional":true,"dc_photos":0,"checkin_photos":0,"photos_loaded":true}]
+[
+ {
+  "date": "2026-12-01",
+  "cambros_washed": 1256,
+  "source": "Daily facility report",
+  "provisional": false,
+  "dc_photos": 30,
+  "checkin_photos": 5,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-02",
+  "cambros_washed": 1030,
+  "source": "Daily facility report",
+  "provisional": false,
+  "dc_photos": 20,
+  "checkin_photos": 4,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-03",
+  "cambros_washed": 1089,
+  "source": "Daily facility report",
+  "provisional": false,
+  "dc_photos": 23,
+  "checkin_photos": 2,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-04",
+  "cambros_washed": 1158,
+  "source": "Daily facility report",
+  "provisional": false,
+  "dc_photos": 22,
+  "checkin_photos": 0,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-05",
+  "cambros_washed": 596,
+  "source": "Daily facility report",
+  "provisional": false,
+  "dc_photos": 16,
+  "checkin_photos": 1,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-06",
+  "cambros_washed": 462,
+  "source": "Daily facility report",
+  "provisional": false,
+  "dc_photos": 13,
+  "checkin_photos": 0,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-07",
+  "cambros_washed": 1132,
+  "source": "Daily facility report",
+  "provisional": false,
+  "dc_photos": 26,
+  "checkin_photos": 0,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-08",
+  "cambros_washed": 1227,
+  "source": "Daily facility report",
+  "provisional": false,
+  "dc_photos": 27,
+  "checkin_photos": 0,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-09",
+  "cambros_washed": 906,
+  "source": "Daily facility report",
+  "provisional": false,
+  "dc_photos": 25,
+  "checkin_photos": 1,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-10",
+  "cambros_washed": 1256,
+  "source": "Daily facility report",
+  "provisional": false,
+  "dc_photos": 27,
+  "checkin_photos": 2,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-11",
+  "cambros_washed": 1181,
+  "source": "Daily facility report",
+  "provisional": false,
+  "dc_photos": 23,
+  "checkin_photos": 2,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-12",
+  "cambros_washed": 304,
+  "source": "Daily facility report",
+  "provisional": false,
+  "dc_photos": 9,
+  "checkin_photos": 0,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-13",
+  "cambros_washed": 597,
+  "source": "Daily facility report",
+  "provisional": false,
+  "dc_photos": 13,
+  "checkin_photos": 0,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-14",
+  "cambros_washed": null,
+  "source": "Site WhatsApp count (provisional)",
+  "provisional": true,
+  "dc_photos": 9,
+  "checkin_photos": 1,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-15",
+  "cambros_washed": null,
+  "source": "Day in progress",
+  "provisional": true,
+  "dc_photos": 0,
+  "checkin_photos": 0,
+  "photos_loaded": true
+ }
+]
