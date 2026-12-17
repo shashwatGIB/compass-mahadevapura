@@ -136,10 +136,19 @@
  },
  {
   "date": "2026-12-16",
+  "cambros_washed": 1103,
+  "source": "Site WhatsApp count (provisional)",
+  "provisional": true,
+  "dc_photos": 18,
+  "checkin_photos": 0,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-17",
   "cambros_washed": null,
   "source": "Day in progress",
   "provisional": true,
-  "dc_photos": 5,
+  "dc_photos": 13,
   "checkin_photos": 0,
   "photos_loaded": true
  }
