@@ -2444,6 +2444,13 @@
  },
  {
   "date": "2026-12-17",
+  "time": "00:06",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/A5826DE3BD727BB226897D47182882AA.jpg"
+ },
+ {
+  "date": "2026-12-17",
   "time": "15:21",
   "kind": "dc",
   "caption": "Delivery challan",
@@ -2532,5 +2539,145 @@
   "kind": "dc",
   "caption": "Delivery challan",
   "src": "photos/A53FAE7FF1FA573464A295DCB48CAD9D.jpg"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "23:16",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/A57F05F7C234713BFAAFFB21FE89C531.jpg"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "23:31",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/A55AED62C41FD3CF446951634EE0C75B.jpg"
+ },
+ {
+  "date": "2026-12-17",
+  "time": "23:47",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/A50AFEEED4F451F4D09820851E2E315B.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "12:29",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/A5EAA17D51C401A96EC76DD0FCE749C0.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "14:25",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/A5C484C6819D5D565EE9365B7D3CAFD5.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "15:01",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/A5183B7498D31FD008285C4E83A4E936.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "15:43",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/A571CD2596B2CAC4F3AACE5C50AA582D.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "15:56",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/A50AC92A5CB47F33C9EF1E86E917024F.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "16:02",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/A5996B21C7F4C22E93DEA24A44F98CF1.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "16:17",
+  "kind": "checkin",
+  "caption": "Geyser working",
+  "src": "photos/AC1B1579EBBC10BF03A657BBC4DEBEC1.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "16:18",
+  "kind": "checkin",
+  "caption": "Dryer temperature",
+  "src": "photos/AC13BC458F30AD5558C74449F8A9940B.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "16:23",
+  "kind": "other",
+  "caption": "Using Break-up for degreasing",
+  "src": "photos/AC4CA240206F73CD8C99F3F70EDF490E.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "16:43",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/ACA0DE3C5196CC067224AAC9E26FF62C.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "16:55",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/AC2DF0BBA7DD5A315F9A30A546194DAE.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "17:28",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/A55D745F5D6BAE4EC98297976F45CB9A.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "17:40",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/A5185190FEEF77F7C4BC81F696ACC958.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "17:59",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/A50757A9DCEA179B141015F3D1FA99B5.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "18:12",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/A5283CE47886C3066BEED10115BD3EF9.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "19:57",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/A5B9FDCAE76B58C401CF8C1591693229.jpg"
+ },
+ {
+  "date": "2026-12-18",
+  "time": "20:07",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/ACCB3D1E5A59FA3A8A4FC431340F1454.jpg"
  }
 ]
