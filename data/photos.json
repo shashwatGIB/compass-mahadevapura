@@ -1999,14 +1999,14 @@
   "time": "19:48",
   "kind": "dc",
   "caption": "Delivery challan",
-  "src": "photos/ACBEEE111AAE1C2AFB6F7FAF7B20C0FA.jpg"
+  "src": "photos/AC4404AF421C277C9A3EC19D07C9384A.jpg"
  },
  {
   "date": "2026-12-13",
   "time": "19:48",
   "kind": "dc",
   "caption": "Delivery challan",
-  "src": "photos/AC4404AF421C277C9A3EC19D07C9384A.jpg"
+  "src": "photos/ACBEEE111AAE1C2AFB6F7FAF7B20C0FA.jpg"
  },
  {
   "date": "2026-12-13",
@@ -2076,14 +2076,14 @@
   "time": "03:23",
   "kind": "dc",
   "caption": "Delivery challan",
-  "src": "photos/ACE1D56AC863A5DEF8D46319899925F8.jpg"
+  "src": "photos/ACAA108C954131A0AAC40A39D0F15C4E.jpg"
  },
  {
   "date": "2026-12-14",
   "time": "03:23",
   "kind": "dc",
   "caption": "Delivery challan",
-  "src": "photos/ACAA108C954131A0AAC40A39D0F15C4E.jpg"
+  "src": "photos/ACE1D56AC863A5DEF8D46319899925F8.jpg"
  },
  {
   "date": "2026-12-14",
@@ -2741,20 +2741,6 @@
   "time": "14:36",
   "kind": "dc",
   "caption": "Delivery challan",
-  "src": "photos/AC620DDE1F36595B783F8072FB206510.jpg"
- },
- {
-  "date": "2026-12-19",
-  "time": "14:36",
-  "kind": "dc",
-  "caption": "Delivery challan",
-  "src": "photos/AC89B7E92A7696475ACD2F31FE2E6310.jpg"
- },
- {
-  "date": "2026-12-19",
-  "time": "14:36",
-  "kind": "dc",
-  "caption": "Delivery challan",
   "src": "photos/AC07FF10CA58E2AEB7804765AA3B1739.jpg"
  },
  {
@@ -2766,10 +2752,31 @@
  },
  {
   "date": "2026-12-19",
+  "time": "14:36",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/AC620DDE1F36595B783F8072FB206510.jpg"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "14:36",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/AC89B7E92A7696475ACD2F31FE2E6310.jpg"
+ },
+ {
+  "date": "2026-12-19",
   "time": "15:01",
   "kind": "dc",
   "caption": "Delivery challan",
   "src": "photos/ACBC26C6ABD5D3E2A9EFF5B1668F0FC9.jpg"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "16:30",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/AC477D2A3F255E6FE8922677E4AFED5E.jpg"
  },
  {
   "date": "2026-12-19",
@@ -2787,10 +2794,10 @@
  },
  {
   "date": "2026-12-19",
-  "time": "16:30",
+  "time": "18:05",
   "kind": "dc",
   "caption": "Delivery challan",
-  "src": "photos/AC477D2A3F255E6FE8922677E4AFED5E.jpg"
+  "src": "photos/AC2CC6DF9397B6FE3FE189120F8F7E15.jpg"
  },
  {
   "date": "2026-12-19",
@@ -2798,13 +2805,6 @@
   "kind": "dc",
   "caption": "Delivery challan",
   "src": "photos/AC6C91282A0B70A4B8ED67A7F394D660.jpg"
- },
- {
-  "date": "2026-12-19",
-  "time": "18:05",
-  "kind": "dc",
-  "caption": "Delivery challan",
-  "src": "photos/AC2CC6DF9397B6FE3FE189120F8F7E15.jpg"
  },
  {
   "date": "2026-12-19",
@@ -2840,5 +2840,61 @@
   "kind": "dc",
   "caption": "Delivery challan",
   "src": "photos/ACB3D6F418E15C66EE194E2D397C4C3F.jpg"
+ },
+ {
+  "date": "2026-12-19",
+  "time": "21:37",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/ACB941F0EFF14EA41D38A80FE668D268.jpg"
+ },
+ {
+  "date": "2026-12-20",
+  "time": "16:22",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/A50B8033C1FDB4496BE16D6F8E3C9E7F.jpg"
+ },
+ {
+  "date": "2026-12-20",
+  "time": "17:06",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/A52299759B8A248DA3B9E655AAD5268D.jpg"
+ },
+ {
+  "date": "2026-12-20",
+  "time": "17:06",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/A5A375EA422DDE22DD5E56866811F139.jpg"
+ },
+ {
+  "date": "2026-12-20",
+  "time": "19:24",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/A5B2AC69BFA219510FD805E504EB29B3.jpg"
+ },
+ {
+  "date": "2026-12-20",
+  "time": "20:14",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/AC657C453DBDFE8B72842AE333918D5F.jpg"
+ },
+ {
+  "date": "2026-12-20",
+  "time": "20:42",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/AC5AC340162FE5C99A3368E2094AC617.jpg"
+ },
+ {
+  "date": "2026-12-20",
+  "time": "21:05",
+  "kind": "dc",
+  "caption": "Delivery challan",
+  "src": "photos/A5504BCCAE804FBE3492918694C00795.jpg"
  }
 ]
