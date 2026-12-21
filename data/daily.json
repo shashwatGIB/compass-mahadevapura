@@ -19,7 +19,7 @@
  },
  {
   "date": "2026-12-03",
-  "cambros_washed": 1089,
+  "cambros_washed": 1146,
   "source": "Daily facility report",
   "provisional": false,
   "dc_photos": 23,
@@ -73,7 +73,7 @@
  },
  {
   "date": "2026-12-09",
-  "cambros_washed": 906,
+  "cambros_washed": 909,
   "source": "Daily facility report",
   "provisional": false,
   "dc_photos": 25,
@@ -82,7 +82,7 @@
  },
  {
   "date": "2026-12-10",
-  "cambros_washed": 1256,
+  "cambros_washed": 1264,
   "source": "Daily facility report",
   "provisional": false,
   "dc_photos": 27,
@@ -118,7 +118,7 @@
  },
  {
   "date": "2026-12-14",
-  "cambros_washed": 1079,
+  "cambros_washed": 1073,
   "source": "Daily facility report",
   "provisional": false,
   "dc_photos": 18,
@@ -127,7 +127,7 @@
  },
  {
   "date": "2026-12-15",
-  "cambros_washed": 958,
+  "cambros_washed": 861,
   "source": "Daily facility report",
   "provisional": false,
   "dc_photos": 17,
@@ -155,28 +155,37 @@
  {
   "date": "2026-12-18",
   "cambros_washed": 1146,
-  "source": "Site WhatsApp count (provisional)",
-  "provisional": true,
+  "source": "Daily facility report",
+  "provisional": false,
   "dc_photos": 22,
   "checkin_photos": 2,
   "photos_loaded": true
  },
  {
   "date": "2026-12-19",
-  "cambros_washed": null,
-  "source": "Site WhatsApp count (provisional)",
-  "provisional": true,
+  "cambros_washed": 386,
+  "source": "Daily facility report",
+  "provisional": false,
   "dc_photos": 16,
   "checkin_photos": 0,
   "photos_loaded": true
  },
  {
   "date": "2026-12-20",
+  "cambros_washed": 583,
+  "source": "Daily facility report",
+  "provisional": false,
+  "dc_photos": 9,
+  "checkin_photos": 0,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-21",
   "cambros_washed": null,
   "source": "Day in progress",
   "provisional": true,
-  "dc_photos": 7,
-  "checkin_photos": 0,
+  "dc_photos": 14,
+  "checkin_photos": 1,
   "photos_loaded": true
  }
 ]
