@@ -199,28 +199,37 @@
  },
  {
   "date": "2026-12-23",
-  "cambros_washed": null,
-  "source": "Day in progress",
-  "provisional": true,
+  "cambros_washed": 1122,
+  "source": "Daily facility report",
+  "provisional": false,
   "dc_photos": 26,
   "checkin_photos": 2,
   "photos_loaded": true
  },
  {
   "date": "2026-12-24",
-  "cambros_washed": null,
-  "source": "Day in progress",
-  "provisional": true,
+  "cambros_washed": 1050,
+  "source": "Daily facility report",
+  "provisional": false,
   "dc_photos": 20,
   "checkin_photos": 0,
   "photos_loaded": true
  },
  {
   "date": "2026-12-25",
+  "cambros_washed": 330,
+  "source": "Daily facility report",
+  "provisional": false,
+  "dc_photos": 5,
+  "checkin_photos": 0,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-26",
   "cambros_washed": null,
   "source": "Day in progress",
   "provisional": true,
-  "dc_photos": 5,
+  "dc_photos": 8,
   "checkin_photos": 0,
   "photos_loaded": true
  }
