@@ -265,7 +265,16 @@
   "cambros_washed": null,
   "source": "Day in progress",
   "provisional": true,
-  "dc_photos": 7,
+  "dc_photos": 18,
+  "checkin_photos": 0,
+  "photos_loaded": true
+ },
+ {
+  "date": "2026-12-31",
+  "cambros_washed": null,
+  "source": "Day in progress",
+  "provisional": true,
+  "dc_photos": 10,
   "checkin_photos": 0,
   "photos_loaded": true
  }
